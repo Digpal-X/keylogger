@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyCapture | Awareness Tool</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="panel victim-panel">
+            <div class="panel-header">
+                <i class="fa-solid fa-note-sticky"></i> SecureNotes v1.0
+            </div>
+            <div class="app-container">
+                <p class="instruction">Type a private message or password below:</p>
+                <textarea id="victim-input" placeholder="Start typing..."></textarea>
+                <div class="app-footer">
+                    <span><i class="fa-solid fa-lock"></i> End-to-End Encrypted</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel hacker-panel">
+            <div class="panel-header red-header">
+                <i class="fa-solid fa-terminal"></i> EXFILTRATION_STREAM [REMOTE_SERVER]
+            </div>
+            <div class="terminal-body">
+                <div id="log-stream">
+                    <div class="line cmd">System: Waiting for keyboard interrupt...</div>
+                </div>
+                <div class="stats">
+                    <span id="char-count">CHARS: 0</span>
+                    <span id="status-msg">STATUS: LISTENING</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

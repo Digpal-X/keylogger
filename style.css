@@ -1,0 +1,108 @@
+:root {
+    --red: #ff3333;
+    --dark: #0a0a0a;
+    --glass: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body, html {
+    margin: 0; padding: 0;
+    height: 100%; width: 100%;
+    background: #000;
+    font-family: 'Inter', sans-serif;
+}
+
+.main-wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+.panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* VICTIM SIDE - LOOKS INNOCENT */
+.victim-panel {
+    background: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.panel-header {
+    font-weight: 600;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.app-container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    resize: none;
+    font-family: 'Inter', sans-serif;
+}
+
+/* HACKER SIDE - YOUR STYLE */
+.hacker-panel {
+    background: var(--dark);
+    color: var(--red);
+    border-left: 2px solid var(--red);
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.red-header {
+    background: rgba(255, 51, 51, 0.1);
+    border-bottom: 1px solid var(--red);
+    color: white;
+}
+
+.terminal-body {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+#log-stream {
+    flex: 1;
+    overflow-y: auto;
+    word-break: break-all;
+}
+
+.line { margin-bottom: 5px; }
+.cmd { color: #888; }
+.key { 
+    color: #fff; 
+    background: rgba(255, 51, 51, 0.2); 
+    padding: 2px 4px; 
+    border-radius: 3px;
+    margin: 2px;
+    display: inline-block;
+}
+
+.stats {
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .main-wrapper { flex-direction: column; }
+}
